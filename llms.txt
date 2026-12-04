@@ -1,0 +1,19 @@
+# field-service-contract-signer
+
+> A Python field-service workflow that signs contracts and returns expiring document links.
+
+## What this repository proves
+
+User outcome: A concrete work-order decision connected to server-side signing and expiring storage links.
+Use case: field contract signing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = "https://api.infrai.cc"`
+
+Infrai capabilities used: pdf.sign, storage.object.presign, storage.bucket.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_contract.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
